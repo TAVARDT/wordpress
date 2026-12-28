@@ -4,9 +4,7 @@
   </a>
 </p>
 
-<div align="center">
 # WordPress Security Hardening Templates
-</div>
 
 <div align="center">
   <p>Elite B2B Security Configurations for WordPress Infrastructure.</p>
